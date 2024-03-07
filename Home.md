@@ -1,4 +1,1 @@
-Welcome to the Super-Soukoban wiki!
-
-
-Probadura
+# Loving Studios: Super Soukoban
