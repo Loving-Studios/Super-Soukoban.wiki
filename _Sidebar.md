@@ -1,8 +1,6 @@
-aaaa
-azzas
-
-
-asasa
-asaa
-
-asdf
+[Home](https://github.com/Loving-Studios/Super-Soukoban/wiki)
+[General Analysis](https://github.com/Loving-Studios/Super-Soukoban/wiki/General-Analysis)
+[Design](https://github.com/Loving-Studios/Super-Soukoban/wiki/Design)
+[UI](https://github.com/Loving-Studios/Super-Soukoban/wiki/UI)
+[Audio](https://github.com/Loving-Studios/Super-Soukoban/wiki/Audio)
+[Art](https://github.com/Loving-Studios/Super-Soukoban/wiki/Art)
