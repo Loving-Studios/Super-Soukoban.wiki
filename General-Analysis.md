@@ -44,3 +44,36 @@ SOK [Gameplay](https://cdn.cloudflare.steamstatic.com/steam/apps/256798267/movie
 
 # Technical Profile
 
+We have used the technical profile for the Neo Geo system as is the supposed console that we are developing for and the first one for which the game was released.
+
+**CPU**:
+The SNES is powered by a 65c816-based processor named Ricoh 5A22.
+The clock speed is approximately 21 MHz (though effectively slower due to various factors).
+
+**PPUs** (Picture Processing Units):
+The SNES’s PPUs are tile and sprite-based.
+These units handle rendering graphics, including backgrounds and sprites.
+
+**APU** (Audio Processing Unit):
+The SNES’s APU is responsible for audio processing and communication with the S-DSP (Sound Digital Signal Processor).
+
+**S-DSP**:
+The S-DSP is the heart of SNES audio, handling sound generation and effects.
+
+**Expansion Chips**:
+The SNES was designed to accommodate enhancement chips integrated into game cartridges.
+These chips allowed for advanced graphics, sound, and gameplay features.
+
+**Memory**:
+RAM: 1 Mbit
+Video RAM: 0.5 Mbit
+Cartridge Size: Ranged from 2 Mbit to 48 Mbit
+
+**Display**:
+Resolution: Up to 512 x 448 pixels
+Colors: 32,768 colors available, with 256 colors on screen
+Maximum Sprite Size: 64 x 64 pixels
+Maximum Sprites on Screen: 128
+
+**Controllers**:
+The SNES controller features a comfortable design with the standard control pad, two extra buttons, and essential L/R shoulder buttons for enhanced gameplay control.
