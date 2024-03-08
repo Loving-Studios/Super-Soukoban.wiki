@@ -1,4 +1,4 @@
-![](https://i.ebayimg.com/images/g/xtIAAOSwWhZlXr9E/s-l400.jpg)
+<img src="https://i.ebayimg.com/images/g/xtIAAOSwWhZlXr9E/s-l400.jpg" width="300" height="300">
 
 _Super Soukoban Complete Box SNES_
 
