@@ -53,11 +53,13 @@ The clock speed is approximately 21 MHz (though effectively slower due to variou
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/5A22-02_01.jpg/220px-5A22-02_01.jpg" width="300" height="300">
 
 
+
 **PPUs** (Picture Processing Units):
 The SNES’s PPUs are tile and sprite-based.
 These units handle rendering graphics, including backgrounds and sprites.
 
 <img src="https://caitsith2.com/snes/images/102_0630.JPG" width="300" height="300">
+
 
 
 **APU** (Audio Processing Unit):
@@ -66,10 +68,12 @@ The SNES’s APU is responsible for audio processing and communication with the 
 <img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Nintendo_S-APU.png" width="300" height="300">
 
 
+
 **S-DSP**:
 The S-DSP is the heart of SNES audio, handling sound generation and effects.
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/7/79/S-SMP_01.jpg" width="300" height="300">
+
 
 
 **Expansion Chips**:
@@ -79,12 +83,14 @@ These chips allowed for advanced graphics, sound, and gameplay features.
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/SuperFX_GSU-2-SP1_chip.jpg/330px-SuperFX_GSU-2-SP1_chip.jpg" width="300" height="300">
 
 
+
 **Memory**:
 * RAM: 1 Mbit
 
 * Video RAM: 0.5 Mbit
 
 * Cartridge Size: Ranged from 2 Mbit to 48 Mbit
+
 
 **Display**:
 * Resolution: Up to 512 x 448 pixels
@@ -94,6 +100,7 @@ These chips allowed for advanced graphics, sound, and gameplay features.
 * Maximum Sprite Size: 64 x 64 pixels
 
 * Maximum Sprites on Screen: 128
+
 
 **Controllers**:
 The SNES controller features a comfortable design with the standard control pad, two extra buttons, and essential L/R shoulder buttons for enhanced gameplay control.
