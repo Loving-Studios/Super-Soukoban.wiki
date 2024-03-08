@@ -2,8 +2,6 @@
 
 _Super Soukoban Complete Box SNES_
 
-***
-
 # Genre
 
 Super Soukoban is a captivating puzzle game developed by Thinking Rabbit and published by Pack-In-Video. In this brain-teasing adventure, players find themselves navigating intricate mazes filled with crates. The objective? To strategically push these crates to their designated storage areas, all while ensuring they don’t accidentally trap themselves or push a crate into an irrecoverable position.
@@ -21,3 +19,9 @@ Here’s the breakdown of the genre:
 * Mind Over Muscle: Super Soukoban embodies the opposite of “run and gun.” It’s more like “think and push.” Your mental agility matters more than reflexes. The satisfaction comes not from explosions, but from that “aha!” moment when you finally slide a crate into its rightful place.
 
 * Nostalgia and Simplicity: While the shoot’em up genre evolved dramatically, Super Soukoban harks back to simpler times. It’s reminiscent of classic puzzle games that captivated players in the early days of gaming.
+
+### Similar Games
+
+Sokoban Classic is the predecessor to Super Soukoban, originated in Japan in the early 1980s. It laid the foundation for the entire Sokoban puzzle subgenre. In Sokoban, you maneuver a warehouse worker who pushes crates to designated storage locations. The catch? Crates can only be pushed (not pulled), and you must plan your moves carefully to avoid getting stuck.
+![](https://www.insertcoinclasicos.com/wp-content/uploads/2014/09/sokoban.gif)
+
