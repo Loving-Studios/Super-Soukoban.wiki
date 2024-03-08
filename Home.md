@@ -1,8 +1,8 @@
 # Loving Studios: Super Soukoban
 
-<img src="https://s3-external-1.amazonaws.com/romhacking-hacks/translations/snes/images/3313titlescreen.png" width="300" height="300">
-<img src="https://lh3.googleusercontent.com/proxy/JS_aUeY-jwnhAYIBJnNCmU8YvF58ZUiTbBN1SxUucms0aRgiXn6YfbxccAl16fFnjmwnAoWg1tanno6R5rsynlwp_s8tQ7MX30_FUgXnefomOFDX4qFztq24MsnY" width="150" height="300">
-<img src="https://www.giantbomb.com/a/uploads/original/2/23093/2623982-supersoukoban001.png" width="300" height="300">
+<img src="https://s3-external-1.amazonaws.com/romhacking-hacks/translations/snes/images/3313titlescreen.png" width="350" height="350">
+<img src="https://lh3.googleusercontent.com/proxy/JS_aUeY-jwnhAYIBJnNCmU8YvF58ZUiTbBN1SxUucms0aRgiXn6YfbxccAl16fFnjmwnAoWg1tanno6R5rsynlwp_s8tQ7MX30_FUgXnefomOFDX4qFztq24MsnY" width="200" height="350">
+<img src="https://www.giantbomb.com/a/uploads/original/2/23093/2623982-supersoukoban001.png" width="350" height="350">
 
 ## Game Description
 
