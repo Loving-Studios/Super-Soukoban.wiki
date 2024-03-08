@@ -36,6 +36,6 @@ Boxxle [Gameplay](https://www.youtube.com/watch?v=TBQNFajFk0E)
 
 * SOK is a classic sokoban puzzle game developed by Siberian Mouse. It was released on December 22, 2017, it's available on Steam. In SOK, your task is to strategically move boxes to their designated positions. The catch? You can only push the boxes (no pulling allowed!). The key for completing each level is to plan your moves carefully and avoide getting stuck.
 
-<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/765940/header.jpg?t=1698750442" width="75" height="75"> <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/765940/ss_2d1ca61a25c6555d54abf58dc92c62aee625b6be.600x338.jpg?t=1698750442" width="75" height="75">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/765940/header.jpg?t=1698750442" width="300" height="300"> <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/765940/ss_2d1ca61a25c6555d54abf58dc92c62aee625b6be.600x338.jpg?t=1698750442" width="300" height="300">
 
 SOK [Gameplay](https://cdn.cloudflare.steamstatic.com/steam/apps/256798267/movie480_vp9.webm?t=1683118941)
