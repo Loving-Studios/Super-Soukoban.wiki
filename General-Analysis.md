@@ -66,13 +66,18 @@ These chips allowed for advanced graphics, sound, and gameplay features.
 
 **Memory**:
 RAM: 1 Mbit
+
 Video RAM: 0.5 Mbit
+
 Cartridge Size: Ranged from 2 Mbit to 48 Mbit
 
 **Display**:
 Resolution: Up to 512 x 448 pixels
+
 Colors: 32,768 colors available, with 256 colors on screen
+
 Maximum Sprite Size: 64 x 64 pixels
+
 Maximum Sprites on Screen: 128
 
 **Controllers**:
