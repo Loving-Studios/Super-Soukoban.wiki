@@ -25,5 +25,5 @@ Here’s the breakdown of the genre:
 Sokoban Classic is the predecessor to Super Soukoban, originated in Japan in the early 1980s. It laid the foundation for the entire Sokoban puzzle subgenre. In Sokoban, you maneuver a warehouse worker who pushes crates to designated storage locations. The catch? Crates can only be pushed (not pulled), and you must plan your moves carefully to avoid getting stuck.
 ![](https://i.ytimg.com/vi/Rjw_q9WH1Ao/maxresdefault.jpg)
 
-[![Sokoban Classic Gameplay](https://i.ytimg.com/vi/Rjw_q9WH1Ao/maxresdefault.jpg)](https://www.youtube.com/watch?v=Rjw_q9WH1Ao  "Sokoban Classic Gameplay" =250x250)
+[![Sokoban Classic Gameplay](https://i.ytimg.com/vi/Rjw_q9WH1Ao/maxresdefault.jpg)](https://www.youtube.com/watch?v=Rjw_q9WH1Ao=250x250  "Sokoban Classic Gameplay")
 
