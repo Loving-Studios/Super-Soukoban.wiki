@@ -1,6 +1,6 @@
 # Loving Studios: Super Soukoban
 
-fotico del team o de algo
+![](https://s3-external-1.amazonaws.com/romhacking-hacks/translations/snes/images/3313titlescreen.png)
 
 ## Game Description
 
