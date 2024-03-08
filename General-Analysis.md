@@ -65,20 +65,20 @@ The SNES was designed to accommodate enhancement chips integrated into game cart
 These chips allowed for advanced graphics, sound, and gameplay features.
 
 **Memory**:
-RAM: 1 Mbit
+* RAM: 1 Mbit
 
-Video RAM: 0.5 Mbit
+* Video RAM: 0.5 Mbit
 
-Cartridge Size: Ranged from 2 Mbit to 48 Mbit
+* Cartridge Size: Ranged from 2 Mbit to 48 Mbit
 
 **Display**:
-Resolution: Up to 512 x 448 pixels
+* Resolution: Up to 512 x 448 pixels
 
-Colors: 32,768 colors available, with 256 colors on screen
+* Colors: 32,768 colors available, with 256 colors on screen
 
-Maximum Sprite Size: 64 x 64 pixels
+* Maximum Sprite Size: 64 x 64 pixels
 
-Maximum Sprites on Screen: 128
+* Maximum Sprites on Screen: 128
 
 **Controllers**:
 The SNES controller features a comfortable design with the standard control pad, two extra buttons, and essential L/R shoulder buttons for enhanced gameplay control.
