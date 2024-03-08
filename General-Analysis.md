@@ -10,14 +10,14 @@ Super Soukoban is a captivating puzzle game developed by Thinking Rabbit and pub
 
 Here’s the breakdown of the genre:
 
-*Puzzle Genre: Super Soukoban falls squarely into the puzzle genre. Unlike the adrenaline-fueled action of shoot’em ups, this game challenges your intellect and spatial reasoning. It’s all about planning your moves, anticipating consequences, and finding the optimal path to success.
+* Puzzle Genre: Super Soukoban falls squarely into the puzzle genre. Unlike the adrenaline-fueled action of shoot’em ups, this game challenges your intellect and spatial reasoning. It’s all about planning your moves, anticipating consequences, and finding the optimal path to success.
 
-*Sokoban Mechanics: The heart of Super Soukoban lies in its Sokoban mechanics. You control a character who pushes crates around the maze. Each crate must be positioned onto a designated spot (usually marked with an X), creating a satisfying sense of order. But beware—the tight spaces and limited maneuverability make this task deceptively tricky.
+* Sokoban Mechanics: The heart of Super Soukoban lies in its Sokoban mechanics. You control a character who pushes crates around the maze. Each crate must be positioned onto a designated spot (usually marked with an X), creating a satisfying sense of order. But beware—the tight spaces and limited maneuverability make this task deceptively tricky.
 
-*Strategic Movement: Unlike the frenetic pace of shoot’em ups, Super Soukoban encourages thoughtful movement. You’ll need to consider every step, plan ahead, and sometimes backtrack to avoid getting stuck. It’s like solving a complex puzzle with each crate you nudge.
+* Strategic Movement: Unlike the frenetic pace of shoot’em ups, Super Soukoban encourages thoughtful movement. You’ll need to consider every step, plan ahead, and sometimes backtrack to avoid getting stuck. It’s like solving a complex puzzle with each crate you nudge.
 
-*No Enemies, Just Crates: Instead of dodging bullets or blasting foes, your primary adversaries are the stubborn crates themselves. They won’t shoot back, but they’ll certainly test your patience and logic.
+* No Enemies, Just Crates: Instead of dodging bullets or blasting foes, your primary adversaries are the stubborn crates themselves. They won’t shoot back, but they’ll certainly test your patience and logic.
 
-*Mind Over Muscle: Super Soukoban embodies the opposite of “run and gun.” It’s more like “think and push.” Your mental agility matters more than reflexes. The satisfaction comes not from explosions, but from that “aha!” moment when you finally slide a crate into its rightful place.
+* Mind Over Muscle: Super Soukoban embodies the opposite of “run and gun.” It’s more like “think and push.” Your mental agility matters more than reflexes. The satisfaction comes not from explosions, but from that “aha!” moment when you finally slide a crate into its rightful place.
 
-*Nostalgia and Simplicity: While the shoot’em up genre evolved dramatically, Super Soukoban harks back to simpler times. It’s reminiscent of classic puzzle games that captivated players in the early days of gaming.
+* Nostalgia and Simplicity: While the shoot’em up genre evolved dramatically, Super Soukoban harks back to simpler times. It’s reminiscent of classic puzzle games that captivated players in the early days of gaming.
