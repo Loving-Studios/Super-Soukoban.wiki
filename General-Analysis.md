@@ -106,3 +106,7 @@ These chips allowed for advanced graphics, sound, and gameplay features.
 The SNES controller features a comfortable design with the standard control pad, two extra buttons, and essential L/R shoulder buttons for enhanced gameplay control.
 
 <img src="https://i.ebayimg.com/images/g/gyQAAOSw8vxj2Pk-/s-l1200.webp" width="300" height="300">
+
+
+# History of the game
+
