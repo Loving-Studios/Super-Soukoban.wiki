@@ -49,25 +49,35 @@ We have used the technical profile for the Super Nintendo Entertainment System, 
 **CPU**:
 The SNES is powered by a 65c816-based processor named [Ricoh 5A22](https://en.wikipedia.org/wiki/Ricoh_5A22).
 The clock speed is approximately 21 MHz (though effectively slower due to various factors).
+
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/5A22-02_01.jpg/220px-5A22-02_01.jpg" width="300" height="300">
+
 
 **PPUs** (Picture Processing Units):
 The SNES’s PPUs are tile and sprite-based.
 These units handle rendering graphics, including backgrounds and sprites.
+
 <img src="https://caitsith2.com/snes/images/102_0630.JPG" width="300" height="300">
+
 
 **APU** (Audio Processing Unit):
 The SNES’s APU is responsible for audio processing and communication with the S-DSP (Sound Digital Signal Processor).
+
 <img src="https://upload.wikimedia.org/wikipedia/commons/4/47/Nintendo_S-APU.png" width="300" height="300">
+
 
 **S-DSP**:
 The S-DSP is the heart of SNES audio, handling sound generation and effects.
+
 <img src="https://upload.wikimedia.org/wikipedia/commons/7/79/S-SMP_01.jpg" width="300" height="300">
+
 
 **Expansion Chips**:
 The SNES was designed to accommodate enhancement chips integrated into game cartridges.
 These chips allowed for advanced graphics, sound, and gameplay features.
+
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/SuperFX_GSU-2-SP1_chip.jpg/330px-SuperFX_GSU-2-SP1_chip.jpg" width="300" height="300">
+
 
 **Memory**:
 * RAM: 1 Mbit
@@ -87,4 +97,5 @@ These chips allowed for advanced graphics, sound, and gameplay features.
 
 **Controllers**:
 The SNES controller features a comfortable design with the standard control pad, two extra buttons, and essential L/R shoulder buttons for enhanced gameplay control.
+
 <img src="https://i.ebayimg.com/images/g/gyQAAOSw8vxj2Pk-/s-l1200.webp" width="300" height="300">
