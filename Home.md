@@ -12,9 +12,9 @@ While Super Soukoban remains a hidden gem, it unfortunately never ventured beyon
 
 ## Members
 
-Xokas [TheWolfG145](https://github.com/TheWolfG145)
+Pablo Sanjosé [XXPabloS](https://github.com/XXPabloS)
 
-Sadam Husein [XXPabloS](https://github.com/XXPabloS)
+Víctor González [TheWolfG145](https://github.com/TheWolfG145)
 
 ## Index
 [General Analysis](https://github.com/Loving-Studios/Super-Soukoban/wiki/General-Analysis)
