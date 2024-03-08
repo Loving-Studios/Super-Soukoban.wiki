@@ -28,3 +28,14 @@ Here’s the breakdown of the genre:
 
 Sokoban Classic [Gameplay](https://www.youtube.com/watch?v=Rjw_q9WH1Ao)
 
+* Boxxle it's a game dveloped by Thinking Rabbit and published by Fujisankei Communications International, Boxxle appeared on the Game Boy and Game Gear handheld consoles. Boxxle offers an impressive 108 levels and introduces two new functions: the ability to undo one move and replay a level up to a certain point. In this game, you play as a protagonist working in a warehouse to earn money for gifts for your girlfriend. Boxxle’s popularity soared due to its release on handheld devices, making it a notable entry in the Sokoban genre.
+
+<img src="https://thekingofgrabs.files.wordpress.com/2020/02/boxxle-game-boy-12.png?w=312&resize=312%2C281&h=281" width="300" height="300">
+
+Boxxle [Gameplay](https://www.youtube.com/watch?v=TBQNFajFk0E)
+
+* SOK is a classic sokoban puzzle game developed by Siberian Mouse. It was released on December 22, 2017, it's available on Steam. In SOK, your task is to strategically move boxes to their designated positions. The catch? You can only push the boxes (no pulling allowed!). The key for completing each level is to plan your moves carefully and avoide getting stuck.
+
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/765940/header.jpg?t=1698750442" width="75" height="75"> <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/765940/ss_2d1ca61a25c6555d54abf58dc92c62aee625b6be.600x338.jpg?t=1698750442" width="75" height="75">
+
+SOK [Gameplay](https://cdn.cloudflare.steamstatic.com/steam/apps/256798267/movie480_vp9.webm?t=1683118941)
