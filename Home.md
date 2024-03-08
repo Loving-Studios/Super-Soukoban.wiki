@@ -1,6 +1,7 @@
 # Loving Studios: Super Soukoban
 
 <img src="https://s3-external-1.amazonaws.com/romhacking-hacks/translations/snes/images/3313titlescreen.png" width="400" height="400">
+<img src="https://www.giantbomb.com/a/uploads/original/2/23093/2623982-supersoukoban001.png" width="400" height="400">
 
 ## Game Description
 
