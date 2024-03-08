@@ -124,4 +124,8 @@ Solving the puzzle necessitates a blend of planning and spatial awareness, ensur
 
 Sokoban's allure transcended geographical boundaries, with adaptations proliferating across diverse computing platforms and devices. Amidst this fervor, Super Soukoban emerged as a distinctive rendition, crafted by Imabayashi himself in 1980. Renowned for its seamless blend of simplicity and complexity, Soukoban swiftly captivated audiences across Asia, solidifying its status as a cultural phenomenon.
 
+<img src="https://pbs.twimg.com/media/FPcLqMoVsAImLy5.jpg" width="300" height="300">
+
+_Japanese game dev & Thinking Rabbit founder Hiroyuki Imabayashi_
+
 The enduring legacy of Sokoban reverberates far beyond the realm of gaming, permeating problem-solving methodologies and fostering logical reasoning skills. Its timeless appeal endures as a testament to the elegance of its rules and the profound depths of its puzzles, ensuring its place as a perennial classic in the pantheon of gaming history.
