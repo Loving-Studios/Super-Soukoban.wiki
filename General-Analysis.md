@@ -24,12 +24,14 @@ Here’s the breakdown of the genre:
 
 * Sokoban Classic is the predecessor to Super Soukoban, originated in Japan in the early 1980s. It laid the foundation for the entire Sokoban puzzle subgenre. In Sokoban, you maneuver a warehouse worker who pushes crates to designated storage locations. The catch? Crates can only be pushed (not pulled), and you must plan your moves carefully to avoid getting stuck.
 
+<img src="https://i.ytimg.com/vi/_iZLe05aJuU/maxresdefault.jpg" width="300" height="300">
 <img src="https://i.ytimg.com/vi/Rjw_q9WH1Ao/maxresdefault.jpg" width="300" height="300">
 
 Sokoban Classic [Gameplay](https://www.youtube.com/watch?v=Rjw_q9WH1Ao)
 
 * Boxxle it's a game dveloped by Thinking Rabbit and published by Fujisankei Communications International, Boxxle appeared on the Game Boy and Game Gear handheld consoles. Boxxle offers an impressive 108 levels and introduces two new functions: the ability to undo one move and replay a level up to a certain point. In this game, you play as a protagonist working in a warehouse to earn money for gifts for your girlfriend. Boxxle’s popularity soared due to its release on handheld devices, making it a notable entry in the Sokoban genre.
 
+<img src="https://i.ebayimg.com/images/g/Nl8AAOSwPktlPYZn/s-l1600.jpg" width="300" height="300">
 <img src="https://thekingofgrabs.files.wordpress.com/2020/02/boxxle-game-boy-12.png?w=312&resize=312%2C281&h=281" width="300" height="300">
 
 Boxxle [Gameplay](https://www.youtube.com/watch?v=TBQNFajFk0E)
