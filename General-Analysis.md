@@ -44,10 +44,10 @@ SOK [Gameplay](https://cdn.cloudflare.steamstatic.com/steam/apps/256798267/movie
 
 # Technical Profile
 
-We have used the technical profile for the Neo Geo system as is the supposed console that we are developing for and the first one for which the game was released.
+We have used the technical profile for the Super Nintendo Entertainment System, _SNES_ system as is the console used for the game release.
 
 **CPU**:
-The SNES is powered by a 65c816-based processor named Ricoh 5A22.
+The SNES is powered by a 65c816-based processor named [Ricoh 5A22](https://en.wikipedia.org/wiki/Ricoh_5A22).
 The clock speed is approximately 21 MHz (though effectively slower due to various factors).
 
 **PPUs** (Picture Processing Units):
