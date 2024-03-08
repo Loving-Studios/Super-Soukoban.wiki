@@ -32,4 +32,8 @@ https://en.wikipedia.org/wiki/Game_design_document
 
 https://www.gamedeveloper.com/business/how-to-write-a-game-design-document
 
-Refs de Soukuban
+https://oldgameshelf.com/games/snes/super-soukoban-2796
+
+https://gamefaqs.gamespot.com/snes/570904-super-soukoban/faqs/51268
+
+https://www.giantbomb.com/super-soukoban/3030-46088/
