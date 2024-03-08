@@ -18,15 +18,15 @@ Xokas [TheWolfG145](https://github.com/TheWolfG145)
 Sadam Husein [XXPabloS](https://github.com/XXPabloS)
 
 ## Index
-[General Analysis](https://github.com/lFreecss/Gunbird/wiki/General-Analysis)
+[General Analysis](https://github.com/Loving-Studios/Super-Soukoban/wiki/General-Analysis)
 
-[Design](https://github.com/lFreecss/Gunbird/wiki/Design)
+[Design](https://github.com/Loving-Studios/Super-Soukoban/wiki/Design)
 
-[UI](https://github.com/lFreecss/Gunbird/wiki/UI)
+[UI](https://github.com/Loving-Studios/Super-Soukoban/wiki/UI)
 
-[Audio](https://github.com/lFreecss/Gunbird/wiki/Audio)
+[Audio](https://github.com/Loving-Studios/Super-Soukoban/wiki/Audio)
 
-[Art](https://github.com/lFreecss/Gunbird/wiki/Art)
+[Art](https://github.com/Loving-Studios/Super-Soukoban/wiki/Art)
 
 [New Character](https://github.com/lFreecss/Gunbird/wiki/Own-Project:-New-Character)
 
