@@ -71,7 +71,7 @@ Furthermore, pressing the Select button enables the option to display or conceal
 
 | Image | Desciption |
 | ------------- |-------------:|
-| ![](https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Backgound.png) | Background  |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Backgound.png" width="32" height="32"> | Background  |
 | ![](https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/BigMenuFrame.png) | Big Menu Frame |
 | ![](https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Box.png) | Box |
 | ![](https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Brick.png) | Brick |
