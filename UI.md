@@ -86,3 +86,10 @@ Furthermore, pressing the Select button enables the option to display or conceal
 | <img src="https://github.com/Loving-Studios/Super-Soukoban/blob/main/Docs/Sprites/Pointer.png" width="32" height="32"> | Pointer |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/ScoreFrame.png" width="256" height="256"> | Score Frame |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/initialMenu.png" width="256" height="256"> | initial Menu |
+
+
+# Sprite sheet
+
+<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/SpriteSheet.png" width="3500" height="1250">
+
+_Sprite sheet of all the UI and ART elements_
