@@ -14,7 +14,7 @@ While the fundamental essence of the game revolves around pure logic and strateg
 
 | Image   | Name | Description  | Highscore | Number of crates to move | limit Steps |
 | ------------- |:-------:| :---------------:|:-----: |:-------:|-------:|
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level1.png" width="600" height="300">   | `1`. Beginner's Warehouse | A simple introduction to the game mechanics, designed to familiarize players with moving crates. | `1000` points | `3` | `90` | 
+| ![Click to view](https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level1.png) | `1`. Beginner's Warehouse | A simple introduction to the game mechanics, designed to familiarize players with moving crates. | `1000` points | `3` | `90` | 
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level2.png" width="600" height="300">   | `2`. Simple Storage | A slightly more complex layout than the first level, requiring players to navigate obstacles. | `1500` points | `4` | `120` | 
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level3.png" width="600" height="300">   | `3`. Boxer's Haven | Introduces tighter spaces and strategic crate placement. | `2000` points | `5` | `50` | 
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level4.png" width="600" height="300">   | `4`. Crate Chaos | A more challenging level with multiple paths and potential blockages. | `2500` points | `6` | `140` | 
