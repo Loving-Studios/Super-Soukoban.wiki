@@ -64,9 +64,9 @@ _Game Document French version_
 
 | Image | Desciption |
 |:-------------:|:-------------:|
-| <img src="" width="1500" height="100"> | Sideways|
-| <img src="" width="900" height="200"> | Up |
-| <img src="" width="900" height="200"> | Down |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/RedThing.png" width="1500" height="100"> | Sideways|
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/RedThing.png" width="900" height="200"> | Up |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/RedThing.png" width="900" height="200"> | Down |
 
 # Animated Intro
 
