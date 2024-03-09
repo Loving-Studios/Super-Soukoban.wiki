@@ -52,6 +52,11 @@ _Game Document French version_
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Pointer.png" width="64" height="64"> | Pointer |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/RedThing.png" width="64" height="64"> | RedThing |
 
-# Level art
+# Sprites Character
 
-Only use power of two image resolutions (256x256, 128x64, etc.).
+| Image | Desciption |
+| ------------- |-------------:|
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/sideways.png" width="900" height="200"> | Sideways|
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Up.png" width="900" height="200"> | Up |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Down.png" width="900" height="200"> | Down |
+
