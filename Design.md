@@ -13,7 +13,7 @@ The simplicity of the plot in Super Soukoban allows the game to focus entirely o
 While the fundamental essence of the game revolves around pure logic and strategic foresight, several fundamental principles consistently recur. Recognizing and comprehending these elements significantly enhance the likelihood of orchestrating future moves with precision, mitigating the need for cumbersome trial and error.
 
 | Image   | Name | Description  | Highscore | Number of crates to move | limit Steps |
-| ------------- |:-------:| :---------------:|:-----: |:-------:|:-------:|
+|:-------------:|:-------:|:---------------:|:-----:|:-------:|:-------:|
 | ![Click to view](https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level1.png) | `1`. Beginner's Warehouse | A simple introduction to the game mechanics, designed to familiarize players with moving crates. | `1000` points | `3` | `90` | 
 | ![Click to view](https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level2.png) | `2`. Simple Storage | A slightly more complex layout than the first level, requiring players to navigate obstacles. | `1500` points | `4` | `120` | 
 | ![Click to view](https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level3.png) | `3`. Boxer's Haven | Introduces tighter spaces and strategic crate placement. | `2000` points | `5` | `50` | 
@@ -28,7 +28,7 @@ While the fundamental essence of the game revolves around pure logic and strateg
 The original controls for Super Soukoban on the SNES:
 
 | key | Desciption |
-| :---: |:-------------:|
+|:---:|:-------------:|
 | `D-pad`| Moves you character, navigates menus |
 | `A` | Confirm menu selection, access menu during game |
 | `B` | Acts as "back" button on menus, resets puzzle in 2 player mode |
