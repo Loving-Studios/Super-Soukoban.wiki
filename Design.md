@@ -21,6 +21,21 @@ The simplicity of the plot in Super Soukoban allows the game to focus entirely o
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level7.png" width="600" height="300">   | `7`. Carton Corner | A level featuring corners and narrow pathways, testing precision. | `4000` points | `9` |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level8.png" width="600" height="300">   | `8`. Cargo Challenge | Presents a challenging layout with limited space for movement. | `4500` points | `10` |
 
+# Controls
+
+The original controls for Super Soukoban on the SNES:
+
+| key | Desciprion |
+| ------------- |-------------:|
+| `D-pad`| Moves you character, navigates menus |
+| `A` | Confirm menu selection, access menu during game |
+| `B` | Acts as "back" button on menus, resets puzzle in 2 player mode |
+| `Y` | Hides the step counter/limit display |
+| `X` | Changes the light level, navigate puzzle editor |
+| `L` | Undo recent moves, navigates puzzle selection menu |
+| `R` | Redo undone moves, navigates puzzle selection menu |
+| `Select` | Navigates menus |
+| `Start` | Confirms menu selections |
 
 # Gameplay
 
@@ -59,18 +74,4 @@ player is about to have their puzzle rotated.
 Since the name of the game is speed, these puzzles tend to be a little
 more open in their design, and can be solves more than one way.
 
-# Controls
 
-The original controls for Super Soukoban on the SNES:
-
-| key | Desciprion |
-| ------------- |-------------:|
-| `D-pad`| Moves you character, navigates menus |
-| `A` | Confirm menu selection, access menu during game |
-| `B` | Acts as "back" button on menus, resets puzzle in 2 player mode |
-| `Y` | Hides the step counter/limit display |
-| `X` | Changes the light level, navigate puzzle editor |
-| `L` | Undo recent moves, navigates puzzle selection menu |
-| `R` | Redo undone moves, navigates puzzle selection menu |
-| `Select` | Navigates menus |
-| `Start` | Confirms menu selections |
