@@ -12,16 +12,16 @@ The simplicity of the plot in Super Soukoban allows the game to focus entirely o
 
 While the fundamental essence of the game revolves around pure logic and strategic foresight, several fundamental principles consistently recur. Recognizing and comprehending these elements significantly enhance the likelihood of orchestrating future moves with precision, mitigating the need for cumbersome trial and error.
 
-| Image   | Name | Description  | Highscore | Number of crates to move |
-| ------------- |:-------:| :---------------:|:-----: |-------:|
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level1.png" width="600" height="300">   | `1`. Beginner's Warehouse | A simple introduction to the game mechanics, designed to familiarize players with moving crates. | `1000` points | `3` |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level2.png" width="600" height="300">   | `2`. Simple Storage | A slightly more complex layout than the first level, requiring players to navigate obstacles. | `1500` points | `4` |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level3.png" width="600" height="300">   | `3`. Boxer's Haven | Introduces tighter spaces and strategic crate placement. | `2000` points | `5` |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level4.png" width="600" height="300">   | `4`. Crate Chaos | A more challenging level with multiple paths and potential blockages. | `2500` points | `6` |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level5.png" width="600" height="300">   | `5`. Basic Blockade | Incorporates blockades and dead ends, requiring careful planning. | `3000` points | `7` |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level6.png" width="600" height="300">   | `6`. Pallet Playground | Introduces the concept of moving crates onto pallets for stacking. | `3500` points | `8` |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level7.png" width="600" height="300">   | `7`. Carton Corner | A level featuring corners and narrow pathways, testing precision. | `4000` points | `9` |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level8.png" width="600" height="300">   | `8`. Cargo Challenge | Presents a challenging layout with limited space for movement. | `4500` points | `10` |
+| Image   | Name | Description  | Highscore | Number of crates to move | limit Steps |
+| ------------- |:-------:| :---------------:|:-----: |:-------:|-------:|
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level1.png" width="600" height="300">   | `1`. Beginner's Warehouse | A simple introduction to the game mechanics, designed to familiarize players with moving crates. | `1000` points | `3` | `30` | 
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level2.png" width="600" height="300">   | `2`. Simple Storage | A slightly more complex layout than the first level, requiring players to navigate obstacles. | `1500` points | `4` | `3` | 
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level3.png" width="600" height="300">   | `3`. Boxer's Haven | Introduces tighter spaces and strategic crate placement. | `2000` points | `5` | `3` | 
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level4.png" width="600" height="300">   | `4`. Crate Chaos | A more challenging level with multiple paths and potential blockages. | `2500` points | `6` | `3` | 
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level5.png" width="600" height="300">   | `5`. Basic Blockade | Incorporates blockades and dead ends, requiring careful planning. | `3000` points | `7` | `3` | 
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level6.png" width="600" height="300">   | `6`. Pallet Playground | Introduces the concept of moving crates onto pallets for stacking. | `3500` points | `8` | `3` | 
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level7.png" width="600" height="300">   | `7`. Carton Corner | A level featuring corners and narrow pathways, testing precision. | `4000` points | `9` | `3` | 
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level8.png" width="600" height="300">   | `8`. Cargo Challenge | Presents a challenging layout with limited space for movement. | `4500` points | `10` | `3` | 
 
 # Controls
 
