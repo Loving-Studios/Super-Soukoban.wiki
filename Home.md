@@ -5,14 +5,9 @@
 _Loving Studios logo_
 
 ## Game Title
-<img src="https://db.hfsplay.fr/files/2020/06/25/5f5cb903-9215-4d91-860e-3a68be62cd73_5F60lAo.png" width="340" height="350">
+<img src="https://db.hfsplay.fr/files/2018/10/06/08668450-a90d-4a14-b919-3f428d8b6ce9.png" width="600" height="400">
 
-
-
-<img src="https://lh3.googleusercontent.com/proxy/JS_aUeY-jwnhAYIBJnNCmU8YvF58ZUiTbBN1SxUucms0aRgiXn6YfbxccAl16fFnjmwnAoWg1tanno6R5rsynlwp_s8tQ7MX30_FUgXnefomOFDX4qFztq24MsnY" width="180" height="350">
-<img src="https://www.giantbomb.com/a/uploads/original/2/23093/2623982-supersoukoban001.png" width="340" height="350">
-
-_Super Soukoban Presentation Frames_
+_Super Soukoban Wheel Logo_
 
 ## Game Description
 
