@@ -45,12 +45,12 @@ _Game Document French version_
 
 | Image | Desciption |
 | ------------- |-------------:|
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Backgound.png" width="128" height="128"> | Background  |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Box.png" width="128" height="128"> | Box |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Brick.png" width="128" height="128"> | Brick |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Floor.png" width="128" height="128"> | Floor |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Backgound.png" width="64" height="64"> | Background  |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Box.png" width="64" height="64"> | Box |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Brick.png" width="64" height="64"> | Brick |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Floor.png" width="64" height="64"> | Floor |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Pointer.png" width="64" height="64"> | Pointer |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/RedThing.png" width="128" height="128"> | RedThing |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/RedThing.png" width="64" height="64"> | RedThing |
 
 # Level art
 
