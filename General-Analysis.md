@@ -102,6 +102,7 @@ These chips allowed for advanced graphics, sound, and gameplay features.
 
 * Maximum Sprites on Screen: 128
 
+* Frames Per Second: 60 FPS
 
 **Controllers**:
 The SNES controller features a comfortable design with the standard control pad, two extra buttons, and essential L/R shoulder buttons for enhanced gameplay control.
