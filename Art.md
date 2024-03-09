@@ -62,7 +62,7 @@ _Game Document French version_
 
 # Animated Intro
 
-Animated [Intro](https://github.com/XXPabloS)
+Animated [Intro](https://github.com/Loving-Studios/Super-Soukoban/raw/main/Docs/Intro/introSS.mp4)
 
 | Image | Desciption |
 |:-------------:|:-------------:|
