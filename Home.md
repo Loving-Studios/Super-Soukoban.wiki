@@ -1,6 +1,6 @@
 # Loving Studios: Super Soukoban
 
-![](https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Logo.png)
+<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Logo.png" width="400" height="400">
 
 _Loving Studios logo_
 
