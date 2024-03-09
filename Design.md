@@ -89,6 +89,8 @@ more open in their design, and can be solves more than one way.
 
 # Controls
 
+The original controls for Super Soukoban on the SNES:
+
 | key | Desciprion |
 | ------------- |-------------:|
 | `D-pad`| Moves you character, navigates menus |
