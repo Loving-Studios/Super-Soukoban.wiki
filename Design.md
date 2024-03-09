@@ -6,7 +6,7 @@ The character makes every move to complete each level because that's the premise
 
 The simplicity of the plot in Super Soukoban allows the game to focus entirely on its core gameplay mechanics, providing players with engaging and challenging puzzles to solve. It's a classic example of a puzzle game where the enjoyment comes from the mental exercise of figuring out the solutions rather than following a narrative-driven storyline.
 
-<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level1.png" width="300" height="300">
+<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level1.png" width="600" height="300">
 
 # Analysis of each level
 
