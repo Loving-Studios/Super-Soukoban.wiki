@@ -13,7 +13,7 @@ You cand find the [UI imatges](https://github.com/Loving-Studios/Super-Soukoban/
 The title screen contains 3 menu options, which are as follows:
 
 | Position | Desciption |
-| ------------- |-------------:|
+| ------------- |-------------|
 | `1`| 1 player game |
 | `2` | 2 player game |
 | `3` | level editor |
@@ -44,7 +44,7 @@ At any point, either player can opt to return to the title screen by simply pres
 Should you press the A button at any juncture throughout the game, a menu box will promptly materialize, presenting four distinct options. To select a specific option, press the A button once more, or alternatively, press the B button to dismiss the menu box. The available options are outlined as follows:
 
 | Position | Desciption |
-| ------------- |-------------:|
+| ------------- |-------------|
 | `1` | Reverts the puzzle back to it's original state  |
 | `2` | Returns player to puzzle selection menu |
 | `3` | Shows a demonstration of the puzzle's solution (This feature is only available after the puzzle has already been solved) |
