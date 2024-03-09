@@ -29,9 +29,9 @@ Opting for a solitary gaming experience initiates redirection to the puzzle sele
 
 The puzzle selection menu encompasses six sets of puzzles, each comprising 50 individual challenges, all readily accessible upon commencement. Navigation within this menu is facilitated by the L and R buttons, allowing players to designate their preferred puzzle set, while the D-pad enables cursor movement across the array of puzzles. Upon selecting a desired puzzle, players initiate gameplay by pressing the A button.
 
-Notably, a password is displayed at the bottom of the screen, affording players the opportunity to preserve their progress. Should players revisit the puzzle selection menu during gameplay, the password is automatically updated to reflect the solved puzzles. To input an alternate password, maneuver the cursor to the lower portion of the menu and depress the down button. Fortunately, the password system exclusively employs characters from the Latin alphabet, enabling users to select and input characters with the A button, with the option to cancel by pressing the B button.
+Notably, a password is displayed at the bottom of the screen, affording players the opportunity to preserve their progress. Should players revisit the puzzle selection menu during gameplay, the password is automatically updated to reflect the solved puzzles. To input an alternate password, manoeuvre the cursor to the lower portion of the menu and depress the down button. Fortunately, the password system exclusively employs characters from the Latin alphabet, enabling users to select and input characters with the A button, with the option to cancel by pressing the B button.
 
-<img src="https://www.productosbuly.com/wp-content/uploads/2021/06/Paco.jpg" width="600" height="300">
+<img src="https://github.com/Loving-Studios/Super-Soukoban/blob/main/Docs/Screenshots/Menu%2BEndingLevel/MapEditor.png" width="600" height="300">
 
 The setup within the two-player menu is straightforward. Each participant selects their respective sprite and confirms their choice by pressing the A button. Player 1's cursor is positioned above the sprites, while Player 2's cursor is located below them. Once both players have made their selections, the game commences.
 
