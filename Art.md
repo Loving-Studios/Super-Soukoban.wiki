@@ -72,6 +72,13 @@ _Explicar porque el personaje tiene animaciones de retrasado_
 
 _Explicar porque el personaje la caja es caja_
 
+# Sprites Character
+
+<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/SpriteSheet.png" width="3000" height="1000">
+
+_Sprite sheet of all the UI and ART elements_
+
+
 # Animated Intro
 
 Animated [Intro](https://github.com/Loving-Studios/Super-Soukoban/raw/main/Docs/Intro/introSS.mp4)
