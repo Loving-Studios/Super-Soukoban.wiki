@@ -60,6 +60,14 @@ _Game Document French version_
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Up.png" width="900" height="200"> | Up |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Down.png" width="900" height="200"> | Down |
 
+# Animations Character
+
+| Image | Desciption |
+|:-------------:|:-------------:|
+| <img src="" width="1500" height="100"> | Sideways|
+| <img src="" width="900" height="200"> | Up |
+| <img src="" width="900" height="200"> | Down |
+
 # Animated Intro
 
 Animated [Intro](https://github.com/Loving-Studios/Super-Soukoban/raw/main/Docs/Intro/introSS.mp4)
