@@ -43,35 +43,25 @@ The original controls for Super Soukoban on the SNES:
 
 In the game, players assume the role of a warehouse porter tasked with maneuvering large crates within intricate stock rooms. The primary objective entails pushing these crates onto designated target spaces, visually denoted by small red circles. Control over the porter is facilitated through the D-pad, whereby pushing boxes is achieved by direct contact in the desired direction. Notably, any box is freely positionable atop any target space.
 
-Strategic navigation is imperative, as boxes can only be propelled from the side opposite to the desired direction of travel. Prudent maneuvering is necessary to prevent boxes from becoming immobilized, a predicament commonly referred to as "deadlock," which renders the puzzle unsolvable. Detailed strategies addressing deadlock scenarios will be expounded upon in the subsequent sections of this FAQ.
+Strategic navigation is imperative, as boxes can only be propelled from the side opposite to the desired direction of travel. Prudent maneuvering is necessary to prevent boxes from becoming immobilized, a predicament commonly referred to as "deadlock," which renders the puzzle unsolvable.
 
 Upon successfully positioning all boxes atop the red circles, the puzzle is deemed solved. A menu prompt emerges, offering options to proceed to the subsequent puzzle or to retry the current one. The former choice is executed by pressing A, while the latter necessitates selecting the second option followed by the A button, or alternatively, pressing B to advance to the subsequent puzzle.
 
-Moreover, a step limit is enforced, denoting each movement of the player across a single space as a step. Surpassing this limit mandates a restart. Step efficiency will be further delineated within the strategies section.
+Moreover, a step limit is enforced, denoting each movement of the player across a single space as a step. Surpassing this limit mandates a restart.
 
-For user convenience, the display indicating step count and limit may be toggled with the Y button, albeit temporarily, as it reappears upon the next movement. The X button serves to toggle between low light and normal settings, although its practical influence on gameplay remains indeterminate. Activation of the in-game menu is achieved by pressing the A button, a feature subject to comprehensive elucidation later on.
+For user convenience, the display indicating step count and limit may be toggled with the Y button, albeit temporarily, as it reappears upon the next movement. The X button serves to toggle between low light and normal settings, although its practical influence on gameplay remains indeterminate. Activation of the in-game menu is achieved by pressing the A button.
 
 At any juncture, players possess the ability to retract recent movements by holding the L button, effectively facilitating a "rewind" function that restores the puzzle to a prior state. Concurrently, the step counter regresses correspondingly. Conversely, the R button enables the redoing of previously undone moves. While it is feasible to rewind to the puzzle's inception, a more expedient approach is to press A twice to achieve the same effect.
 
 ### 2 PLAYER GAME
 
-Both players start by choosing their sprite. You are each given an
-identical puzzle to solve. The winner is the person who does so first.
-Be warned, however, that every now and then, the computer will randomly
-rotate your puzzle by 90 degrees. A point is awarded to the player who
-solves his/her puzzle first, and the winner is the first player to get
-3 points. After a winner is decided, you will have the choice to either
-keep playing with same sprites, or with different ones.
+In this 2 players mode, both players commence by selecting their respective sprites. Each participant is presented with an identical puzzle to resolve, with victory bestowed upon the individual who achieves this feat first.
 
-Be warned, however, that you cannot rewind the puzzle in this mode, so
-if you accidentally end up in a deadlock, you must press B button and
-reset the puzzle back to it's original state. There is a display at the
-top of the screen showing each players progress, as well as a porter
-running back and forth with a box in hand. He will randomly fall over
-and whichever half of the display he lands on will determine which
-player is about to have their puzzle rotated.
+However, it's essential to note that intermittently, the computer will subject your puzzle to a random 90-degree rotation. A point is awarded to the player who successfully solves their puzzle initially, and the ultimate victor is the first to amass three points. Following the determination of a winner, players are presented with the option to either persist with the same sprites or opt for different ones.
 
-Since the name of the game is speed, these puzzles tend to be a little
-more open in their design, and can be solves more than one way.
+It's crucial to recognize that in this mode, puzzle rewinding is not permissible. Therefore, in the event of an inadvertent deadlock, players must utilize the B button to reset the puzzle to its original configuration. A display located at the top of the screen showcases the progress of each player, accompanied by the presence of a porter traversing back and forth while carrying a crate. The porter's occasional mishaps, resulting in a fall, dictate which player's puzzle is destined for rotation.
 
+Given the emphasis on swiftness inherent in this mode, puzzles are typically designed with a degree of openness, allowing for multiple solution pathways.
+
+# Stategies
 
