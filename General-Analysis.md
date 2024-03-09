@@ -114,8 +114,8 @@ The SNES controller features a comfortable design with the standard control pad,
 
 Super Soukoban, an illustrious chapter in the annals of gaming history, traces its origins back to the conceptualization of Sokoban, a captivating puzzle video game. Crafted by Hiroyuki Imabayashi in 1981, Sokoban, translating to "warehouse keeper" in Japanese, debuted in December 1982. The game immerses players into the role of a worker navigating a warehouse labyrinth teeming with boxes, tasked with pushing them to designated storage spots.
 
-<img src="https://i.ebayimg.com/images/g/Nj4AAOSwG3BlXlMW/s-l1200.jpg" width="200" height="200">
-<img src="https://i.ebayimg.com/images/g/RsMAAOSw8nZjFw3M/s-l1600.jpg" width="200" height="200">
+<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Artwork/Cartucho.jpg" width="200" height="200">
+<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Artwork/CartuchoFront.jpg" width="200" height="200">
 
 
 Set against a grid of squares, with some squares housing boxes and others serving as storage locations, gameplay hinges on strategic movement. Players maneuver horizontally or vertically across vacant floor squares, encountering impassable barriers in the form of walls or boxes. Each push demands meticulous forethought, as a single misstep could result in insurmountable obstacles, such as boxed-in corners or blockades.
