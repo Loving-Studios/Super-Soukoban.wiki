@@ -26,45 +26,17 @@ The simplicity of the plot in Super Soukoban allows the game to focus entirely o
 
 ### 1 PLAYER GAME
 
-You will be controlling a warehouse porter as he moves large crates around
-in various, labyrinthine stock rooms. The object of the game is to push
-said boxes over target spaces, which are shown to have small red circles
-over them. You control the porter using the D-pad, and push the boxes by
-simply walking up against them in the desired direction. Any box may be 
-placed over any target space.
+In the game, players assume the role of a warehouse porter tasked with maneuvering large crates within intricate stock rooms. The primary objective entails pushing these crates onto designated target spaces, visually denoted by small red circles. Control over the porter is facilitated through the D-pad, whereby pushing boxes is achieved by direct contact in the desired direction. Notably, any box is freely positionable atop any target space.
 
-The thing to keep in mind is that, since a box can only be pushed from
-the side opposite to the direction you wish to travel, you will need to
-move each box around the room strategically in order to prevent them from
-getting stuck, thus rendering the puzzle unsolvable. This is usually
-referred to as "deadlock" and I will speak about it more in the strategies
-section of this FAQ.
+Strategic navigation is imperative, as boxes can only be propelled from the side opposite to the desired direction of travel. Prudent maneuvering is necessary to prevent boxes from becoming immobilized, a predicament commonly referred to as "deadlock," which renders the puzzle unsolvable. Detailed strategies addressing deadlock scenarios will be expounded upon in the subsequent sections of this FAQ.
 
-Once all the boxes have been pushed over the red circles, the puzzle has been
-solved. A menu will come up asking if you wish to move on to the next puzzle
-or try again. Choose the first option and press A to retry the current puzzle,
-choose the second option and press A, or simply press B to move on to the next
-puzzle.
+Upon successfully positioning all boxes atop the red circles, the puzzle is deemed solved. A menu prompt emerges, offering options to proceed to the subsequent puzzle or to retry the current one. The former choice is executed by pressing A, while the latter necessitates selecting the second option followed by the A button, or alternatively, pressing B to advance to the subsequent puzzle.
 
-There is also a step limit in place, meaning that every time the player
-moves one space (each space is roughly the size of a box) it is counted
-as a step. If the player exceeds the step limit, he/she must must start
-over. Step efficiency will also be discussed in strategies.
+Moreover, a step limit is enforced, denoting each movement of the player across a single space as a step. Surpassing this limit mandates a restart. Step efficiency will be further delineated within the strategies section.
 
-If the display showing the step count and limit is in your way, you may 
-press Y to hide it, however, as soon as you make your next move, it will
-reappear. Pressing X toggles between low light and normal. As far as I
-can tell, this function has no effect on the gameplay. Pressing A brings
-up an in-game menu, which I'll discuss in greater detail later.
+For user convenience, the display indicating step count and limit may be toggled with the Y button, albeit temporarily, as it reappears upon the next movement. The X button serves to toggle between low light and normal settings, although its practical influence on gameplay remains indeterminate. Activation of the in-game menu is achieved by pressing the A button, a feature subject to comprehensive elucidation later on.
 
-If, any any point, you wish to take back one or more recent moves, you
-may do so by holding down the L button. This will act as a kind of
-"rewind" and allow you to return the puzzle to a previous state. The step
-counter will also roll back when you do this. If you wish to redo one or
-more moves that you have recently undone, you may do so by holding down
-R button. It is possible to rewind all the way back to the beginning of
-the puzzle, but it would be more convenient to simply press A twice for
-the same effect.
+At any juncture, players possess the ability to retract recent movements by holding the L button, effectively facilitating a "rewind" function that restores the puzzle to a prior state. Concurrently, the step counter regresses correspondingly. Conversely, the R button enables the redoing of previously undone moves. While it is feasible to rewind to the puzzle's inception, a more expedient approach is to press A twice to achieve the same effect.
 
 ### 2 PLAYER GAME
 
