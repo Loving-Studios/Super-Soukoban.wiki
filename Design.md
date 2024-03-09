@@ -13,8 +13,9 @@ The simplicity of the plot in Super Soukoban allows the game to focus entirely o
 | Image   | Name | Description  | Highscore | Number of crates to move |
 | ------------- |:-------:| :---------------:|:-----: |-------:|
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level1.png" width="600" height="300">   | Beginner's Warehouse | A simple introduction to the game mechanics, designed to familiarize players with moving crates. | 1000 points | 3 |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level1.png" width="600" height="300">   | Beginner's Warehouse | A simple introduction to the game mechanics, designed to familiarize players with moving crates. | 1000 points | 3 |
-
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level1.png" width="600" height="300">   | Simple Storage | A slightly more complex layout than the first level, requiring players to navigate obstacles. | 1500 points | 4 |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level1.png" width="600" height="300">   | Simple Storage | Introduces tighter spaces and strategic crate placement. | 2000 points | 5 |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level1.png" width="600" height="300">   | Simple Storage | Introduces tighter spaces and strategic crate placement. | 2000 points | 5 |
 
 
 
