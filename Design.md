@@ -10,6 +10,8 @@ The simplicity of the plot in Super Soukoban allows the game to focus entirely o
 
 # Analysis of each level
 
+While the fundamental essence of the game revolves around pure logic and strategic foresight, several fundamental principles consistently recur. Recognizing and comprehending these elements significantly enhance the likelihood of orchestrating future moves with precision, mitigating the need for cumbersome trial and error.
+
 | Image   | Name | Description  | Highscore | Number of crates to move |
 | ------------- |:-------:| :---------------:|:-----: |-------:|
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level1.png" width="600" height="300">   | `1`. Beginner's Warehouse | A simple introduction to the game mechanics, designed to familiarize players with moving crates. | `1000` points | `3` |
@@ -62,6 +64,3 @@ However, it's essential to note that intermittently, the computer will subject y
 It's crucial to recognize that in this mode, puzzle rewinding is not permissible. Therefore, in the event of an inadvertent deadlock, players must utilize the B button to reset the puzzle to its original configuration. A display located at the top of the screen showcases the progress of each player, accompanied by the presence of a porter traversing back and forth while carrying a crate. The porter's occasional mishaps, resulting in a fall, dictate which player's puzzle is destined for rotation.
 
 Given the emphasis on swiftness inherent in this mode, puzzles are typically designed with a degree of openness, allowing for multiple solution pathways.
-
-# Stategies
-
