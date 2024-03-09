@@ -60,3 +60,64 @@ _Game Document French version_
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Up.png" width="900" height="200"> | Up |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Down.png" width="900" height="200"> | Down |
 
+# Animated Intro
+
+| Image | Desciption |
+|:-------------:|:-------------:|
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/sideways.png" width="400" height="400"> | Frame 1 |
+| <img src="" width="400" height="400"> | Frame 2 |
+| <img src="" width="400" height="400"> | Frame 3 |
+| <img src="" width="400" height="400"> | Frame 4 |
+| <img src="" width="400" height="400"> | Frame 5 |
+| <img src="" width="400" height="400"> | Frame 2 |
+| <img src="" width="400" height="400"> | Frame 3 |
+| <img src="" width="400" height="400"> | Frame 4 |
+| <img src="" width="400" height="400"> | Frame 5 |
+| <img src="" width="400" height="400"> | Frame 2 |
+| <img src="" width="400" height="400"> | Frame 3 |
+| <img src="" width="400" height="400"> | Frame 4 |
+| <img src="" width="400" height="400"> | Frame 5 |
+| <img src="" width="400" height="400"> | Frame 2 |
+| <img src="" width="400" height="400"> | Frame 3 |
+| <img src="" width="400" height="400"> | Frame 4 |
+| <img src="" width="400" height="400"> | Frame 5 |
+| <img src="" width="400" height="400"> | Frame 2 |
+| <img src="" width="400" height="400"> | Frame 3 |
+| <img src="" width="400" height="400"> | Frame 4 |
+| <img src="" width="400" height="400"> | Frame 5 |
+| <img src="" width="400" height="400"> | Frame 2 |
+| <img src="" width="400" height="400"> | Frame 3 |
+| <img src="" width="400" height="400"> | Frame 4 |
+| <img src="" width="400" height="400"> | Frame 5 |
+| <img src="" width="400" height="400"> | Frame 2 |
+| <img src="" width="400" height="400"> | Frame 3 |
+| <img src="" width="400" height="400"> | Frame 4 |
+| <img src="" width="400" height="400"> | Frame 5 |
+| <img src="" width="400" height="400"> | Frame 2 |
+| <img src="" width="400" height="400"> | Frame 3 |
+| <img src="" width="400" height="400"> | Frame 4 |
+| <img src="" width="400" height="400"> | Frame 5 |
+| <img src="" width="400" height="400"> | Frame 2 |
+| <img src="" width="400" height="400"> | Frame 3 |
+| <img src="" width="400" height="400"> | Frame 4 |
+| <img src="" width="400" height="400"> | Frame 5 |
+| <img src="" width="400" height="400"> | Frame 2 |
+| <img src="" width="400" height="400"> | Frame 3 |
+| <img src="" width="400" height="400"> | Frame 4 |
+| <img src="" width="400" height="400"> | Frame 5 |
+| <img src="" width="400" height="400"> | Frame 2 |
+| <img src="" width="400" height="400"> | Frame 3 |
+| <img src="" width="400" height="400"> | Frame 4 |
+| <img src="" width="400" height="400"> | Frame 5 |
+| <img src="" width="400" height="400"> | Frame 2 |
+| <img src="" width="400" height="400"> | Frame 3 |
+| <img src="" width="400" height="400"> | Frame 4 |
+| <img src="" width="400" height="400"> | Frame 5 |
+| <img src="" width="400" height="400"> | Frame 2 |
+| <img src="" width="400" height="400"> | Frame 3 |
+| <img src="" width="400" height="400"> | Frame 4 |
+| <img src="" width="400" height="400"> | Frame 5 |
+| <img src="" width="400" height="400"> | Frame 2 |
+| <img src="" width="400" height="400"> | Frame 3 |
+| <img src="" width="400" height="400"> | Frame 4 |
+| <img src="" width="400" height="400"> | Frame 5 |
