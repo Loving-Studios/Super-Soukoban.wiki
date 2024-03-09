@@ -28,7 +28,7 @@ While the fundamental essence of the game revolves around pure logic and strateg
 The original controls for Super Soukoban on the SNES:
 
 | key | Desciption |
-| ------------- |-------------:|
+| --- |-------------:|
 | `D-pad`| Moves you character, navigates menus |
 | `A` | Confirm menu selection, access menu during game |
 | `B` | Acts as "back" button on menus, resets puzzle in 2 player mode |
