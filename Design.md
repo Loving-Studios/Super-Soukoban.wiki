@@ -10,7 +10,11 @@ The simplicity of the plot in Super Soukoban allows the game to focus entirely o
 
 # Analysis of each level
 
-
+| Image   | Name | Description  | Highscore | Number of crates to move |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level1.png" width="600" height="300">   | Beginner's Warehouse | A simple introduction to the game mechanics, designed to familiarize players with moving crates. | 1000 points | 3 |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level1.png" width="600" height="300">   | Beginner's Warehouse | A simple introduction to the game mechanics, designed to familiarize players with moving crates. | 1000 points | 3 |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level1.png" width="600" height="300">   | Beginner's Warehouse | A simple introduction to the game mechanics, designed to familiarize players with moving crates. | 1000 points | 3 |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Levels/Level1.png" width="600" height="300">   | Beginner's Warehouse | A simple introduction to the game mechanics, designed to familiarize players with moving crates. | 1000 points | 3 |
 
 
 
