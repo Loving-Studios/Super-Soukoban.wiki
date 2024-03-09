@@ -70,7 +70,7 @@ Furthermore, pressing the Select button enables the option to display or conceal
 # Sprite sheet UI elements
 
 | Image | Desciption |
-| ------------- |-------------:|
+| ------------- |-------------|
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/BigMenuFrame.png" width="256" height="256"> | Big Menu Frame |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/CloudSprite.png" width="256" height="256"> | Cloud |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/CodeFrame.png" width="256" height="256"> | Code Frame |
