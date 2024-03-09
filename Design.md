@@ -92,6 +92,11 @@ more open in their design, and can be solves more than one way.
 | key | Desciprion |
 | ------------- |-------------:|
 | D-pad | Moves you character, navigates menus |
-| D-pad | Moves you character, navigates menus |
-| D-pad | Moves you character, navigates menus |
-| D-pad | Moves you character, navigates menus |
+| A | Confirm menu selection, access menu during game |
+| B | Acts as "back" button on menus, resets puzzle in 2 player mode |
+| Y | Hides the step counter/limit display |
+| X | Changes the light level, navigate puzzle editor |
+| L | Undo recent moves, navigates puzzle selection menu |
+| R | Redo undone moves, navigates puzzle selection menu |
+| Select | Navigates menus |
+| Start | Confirms menu selections |
