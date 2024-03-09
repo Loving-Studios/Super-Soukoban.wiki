@@ -47,8 +47,7 @@ Should you press the A button at any juncture throughout the game, a menu box wi
 | ------------- |-------------:|
 | `1` | Reverts the puzzle back to it's original state  |
 | `2` | Returns player to puzzle selection menu |
-| `3` | Shows a demonstration of the puzzle's solution (This feature is only 
-available after the puzzle has already been solved) |
+| `3` | Shows a demonstration of the puzzle's solution (This feature is only available after the puzzle has already been solved) |
 | `4` | Return to the title screen |
 
 
@@ -60,8 +59,13 @@ Opting for the first option from the menu list grants access to map editing func
 
 Furthermore, pressing the Select button enables the option to display or conceal the square grid overlaying the floor.
 
+### Winning
 
+<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Menu%2BEndingLevel/Winning.png" width="600" height="300">
 
+### Losing
+
+<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Menu%2BEndingLevel/Losing.png" width="600" height="300">
 
 # HUD Analysis
 
