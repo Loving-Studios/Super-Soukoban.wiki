@@ -20,7 +20,7 @@ The title screen contains 3 menu options, which are as follows:
 
 You may press either Start or A to make a selection.
 
-### PUZZLE SELECTION MENU
+### Puzzle Selection Menu
 
 <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Menu%2BEndingLevel/Choosing%20Menu.png" width="600" height="300">
 
@@ -37,7 +37,7 @@ The setup within the two-player menu is straightforward. Each participant select
 
 At any point, either player can opt to return to the title screen by simply pressing the B button.
 
-### IN GAME MENU
+### In Game Menu
 
 <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Menu%2BEndingLevel/Pause%20Menu.png" width="600" height="300">
 
@@ -52,7 +52,13 @@ available after the puzzle has already been solved) |
 | `4` | Return to the title screen |
 
 
+### Map Editor
 
+<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Menu%2BEndingLevel/Pause%20Menu.png" width="600" height="300">
+
+Opting for the first option from the menu list grants access to map editing functionality. Subsequently, a diminutive cursor will materialize on the screen. Maneuver the cursor over the desired square on the map and press the A button to deposit an object at that location. Conversely, to eliminate an object, position the cursor over it and press the B button. Objects that can be placed include walls, target spaces, boxes, or the starting point. A small box situated in the corner will exhibit the currently selected item for placement, with the ability to toggle between them facilitated by pressing either the L or R button.
+
+Furthermore, pressing the Select button enables the option to display or conceal the square grid overlaying the floor.
 
 
 
