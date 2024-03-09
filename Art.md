@@ -74,7 +74,7 @@ _Explicar porque el personaje la caja es caja_
 
 # Sprites Character
 
-<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/SpriteSheet.png" width="3000" height="1000">
+<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/SpriteSheet.png" width="3500" height="1250">
 
 _Sprite sheet of all the UI and ART elements_
 
