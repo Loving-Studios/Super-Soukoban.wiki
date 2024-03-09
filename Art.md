@@ -39,7 +39,7 @@ _Final Logo_
 
 <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Artwork/Doc.jpg" width="600" height="700">
 
-_Game Document_
+_Game Document French version_
 
 # Sprites
 
