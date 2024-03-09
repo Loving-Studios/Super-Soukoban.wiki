@@ -53,7 +53,7 @@ Should you press the A button at any juncture throughout the game, a menu box wi
 
 ### Map Editor
 
-<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Menu%2BEndingLevel/Pause%20Menu.png" width="600" height="300">
+<img src="https://github.com/Loving-Studios/Super-Soukoban/blob/main/Docs/Screenshots/Menu%2BEndingLevel/MapEditor.png" width="600" height="300">
 
 Opting for the first option from the menu list grants access to map editing functionality. Subsequently, a diminutive cursor will materialize on the screen. Maneuver the cursor over the desired square on the map and press the A button to deposit an object at that location. Conversely, to eliminate an object, position the cursor over it and press the B button. Objects that can be placed include walls, target spaces, boxes, or the starting point. A small box situated in the corner will exhibit the currently selected item for placement, with the ability to toggle between them facilitated by pressing either the L or R button.
 
