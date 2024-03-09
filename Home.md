@@ -1,8 +1,15 @@
 # Loving Studios: Super Soukoban
 
+![](https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Logo.png)
+
+_Loving Studios logo_
+
+## Game Title
 <img src="https://s3-external-1.amazonaws.com/romhacking-hacks/translations/snes/images/3313titlescreen.png" width="340" height="350">
 <img src="https://lh3.googleusercontent.com/proxy/JS_aUeY-jwnhAYIBJnNCmU8YvF58ZUiTbBN1SxUucms0aRgiXn6YfbxccAl16fFnjmwnAoWg1tanno6R5rsynlwp_s8tQ7MX30_FUgXnefomOFDX4qFztq24MsnY" width="180" height="350">
 <img src="https://www.giantbomb.com/a/uploads/original/2/23093/2623982-supersoukoban001.png" width="340" height="350">
+
+_Super Soukoban Presentation Frames_
 
 ## Game Description
 
