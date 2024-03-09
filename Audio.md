@@ -2,7 +2,7 @@
 
 In the following [link](https://github.com/Loving-Studios/Super-Soukoban/tree/main/Docs/Music) you can find the folder with all the music tracks. The game has only music, no sound effects or voices.
 
-| Track | Title | When it sounds | Screenshot | 
+| Track | Title | When it sounds | Image of when it starts | 
 | :-------------: |:-------------:| :-------------:|:-------------:|
 | `1`| [01 Opening](https://github.com/Loving-Studios/Super-Soukoban/raw/main/Docs/Music/01%20Opening.ogg) | During the opening| <img src="" width="64" height="64"> |
 | `2` | [02 Title Screen](https://github.com/Loving-Studios/Super-Soukoban/raw/main/Docs/Music/02%20Title%20Screen.ogg) | In the Main Menu| | <img src="" width="64" height="64"> |
