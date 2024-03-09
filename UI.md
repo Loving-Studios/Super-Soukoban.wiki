@@ -71,15 +71,15 @@ Furthermore, pressing the Select button enables the option to display or conceal
 
 | Image | Desciption |
 | ------------- |-------------:|
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/BigMenuFrame.png" width="128" height="128"> | Big Menu Frame |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/CloudSprite.png" width="128" height="128"> | Cloud |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/CodeFrame.png" width="128" height="128"> | Code Frame |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/FrameTest.png" width="128" height="128"> | Test Frame |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/LevelButton.png" width="128" height="128"> | Level Button |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/NextLevelFrame.png" width="128" height="128"> | Next Level Frame|
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/NextlevelMessage.png" width="128" height="128"> | Next Level Message |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/NumbersAndLetters.png" width="128" height="128"> | Numbers And Letters|
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/CloudSprite.png" width="128" height="128"> | Cloud |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/CloudSprite.png" width="128" height="128"> | Cloud |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/CloudSprite.png" width="128" height="128"> | Cloud |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/CloudSprite.png" width="128" height="128"> | Cloud |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/BigMenuFrame.png" width="256" height="256"> | Big Menu Frame |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/CloudSprite.png" width="256" height="256"> | Cloud |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/CodeFrame.png" width="256" height="256"> | Code Frame |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/FrameTest.png" width="256" height="256"> | Test Frame |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/LevelButton.png" width="256" height="256"> | Level Button |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/NextLevelFrame.png" width="256" height="256"> | Next Level Frame|
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/NextlevelMessage.png" width="256" height="256"> | Next Level Message |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/NumbersAndLetters.png" width="256" height="256"> | Numbers And Letters|
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/PauseMenu.png" width="256" height="256"> | Pause Menu|
+| <img src="https://github.com/Loving-Studios/Super-Soukoban/blob/main/Docs/Sprites/Pointer.png" width="32" height="32"> | Pointer |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/ScoreFrame.png" width="256" height="256"> | Score Frame |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/initialMenu.png" width="256" height="256"> | initial Menu |
