@@ -4,7 +4,7 @@
 [El Rap De Fernanfloo](https://www.youtube.com/watch?v=uHjW3zxbyf4)
 
 | Track| Title| When it sounds|
-| :-------------: |:-------------:|
+| :-------------: |:-------------:| :-------------:|
 | `1`| 01 Opening | During the opening|
 | `2` | 02 Title Screen | In the Main Menu|
 | `3` | 03 Stage Select & Vs. Mode | During the Stage Selection|
