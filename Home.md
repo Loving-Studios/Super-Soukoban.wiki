@@ -5,7 +5,7 @@
 _Loving Studios logo_
 
 ## Game Title
-<img src="https://db.hfsplay.fr/files/2018/10/06/08668450-a90d-4a14-b919-3f428d8b6ce9.png" width="600" height="400">
+<img src="https://db.hfsplay.fr/files/2018/10/06/08668450-a90d-4a14-b919-3f428d8b6ce9.png" width="800" height="400">
 
 _Super Soukoban Wheel Logo_
 
