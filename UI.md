@@ -81,7 +81,7 @@ Furthermore, pressing the Select button enables the option to display or conceal
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/LevelButton.png" width="256" height="256"> | Level Button |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/NextLevelFrame.png" width="256" height="256"> | Next Level Frame|
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/NextlevelMessage.png" width="256" height="256"> | Next Level Message |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/NumbersAndLetters.png" width="256" height="256"> | Numbers And Letters|
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/NumbersAndLetters.png" width="256" height="256"> | Characters, Numbers And Letters|
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/PauseMenu.png" width="256" height="256"> | Pause Menu|
 | <img src="https://github.com/Loving-Studios/Super-Soukoban/blob/main/Docs/Sprites/Pointer.png" width="32" height="32"> | Pointer |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/ScoreFrame.png" width="256" height="256"> | Score Frame |
