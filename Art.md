@@ -66,7 +66,8 @@ _Main character, sprite of walking animations_
 
 | Image | Desciption |
 |:-------------:|:-------------:|
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/RedThing.png" width="900" height="200"> | Sideways|
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/RedThing.png" width="900" height="200"> | Walk Right |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/WalkLeft.png" width="900" height="200"> | Walk Left |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/RedThing.png" width="900" height="200"> | Up |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/RedThing.png" width="900" height="200"> | Down |
 
