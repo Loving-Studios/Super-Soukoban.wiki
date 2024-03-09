@@ -67,10 +67,6 @@ Furthermore, pressing the Select button enables the option to display or conceal
 
 <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Menu%2BEndingLevel/Losing.png" width="600" height="300">
 
-# HUD Analysis
-
-each area of the in-game UI should be explained.
-
 # Sprite sheet UI elements
 
 typos, buttons, bars, icons, etc.
