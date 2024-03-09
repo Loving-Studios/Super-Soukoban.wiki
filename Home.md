@@ -34,7 +34,7 @@ Víctor González [TheWolfG145](https://github.com/TheWolfG145)
 
 [Art](https://github.com/Loving-Studios/Super-Soukoban/wiki/Art)
 
-## References
+## References Used
 https://en.wikipedia.org/wiki/Game_design_document
 
 https://www.gamedeveloper.com/business/how-to-write-a-game-design-document
@@ -44,3 +44,5 @@ https://oldgameshelf.com/games/snes/super-soukoban-2796
 https://gamefaqs.gamespot.com/snes/570904-super-soukoban/faqs/51268
 
 https://www.giantbomb.com/super-soukoban/3030-46088/
+
+https://db.hfsplay.fr/games/32552-super-soukoban?lang=en
