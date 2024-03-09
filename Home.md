@@ -48,3 +48,5 @@ https://www.giantbomb.com/super-soukoban/3030-46088/
 https://db.hfsplay.fr/games/32552-super-soukoban?lang=en
 
 https://youtu.be/hOEMdJSbXCs?si=nfCNhU6eGCdvwLS7
+
+https://www.zophar.net/music/nintendo-snes-spc/super-soukoban
