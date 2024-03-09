@@ -69,4 +69,9 @@ Furthermore, pressing the Select button enables the option to display or conceal
 
 # Sprite sheet UI elements
 
-typos, buttons, bars, icons, etc.
+| Image | Desciption |
+| ------------- |-------------:|
+| ![](https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Backgound.png) | Background  |
+| ![](https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/BigMenuFrame.png) | Big Menu Frame |
+| ![](https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Box.png) | Box |
+| ![](https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Brick.png) | Brick |
