@@ -44,7 +44,7 @@ _Game Document French version_
 # Sprites
 
 | Image | Desciption |
-| ------------- |-------------:|
+| ------------- |:-------------:|
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Backgound.png" width="64" height="64"> | Background  |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Box.png" width="64" height="64"> | Box |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Brick.png" width="64" height="64"> | Brick |
@@ -55,7 +55,7 @@ _Game Document French version_
 # Sprites Character
 
 | Image | Desciption |
-| ------------- |-------------:|
+| ------------- |:-------------:|
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/sideways.png" width="1500" height="100"> | Sideways|
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Up.png" width="900" height="200"> | Up |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Down.png" width="900" height="200"> | Down |
