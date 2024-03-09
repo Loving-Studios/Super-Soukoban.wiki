@@ -46,3 +46,5 @@ https://gamefaqs.gamespot.com/snes/570904-super-soukoban/faqs/51268
 https://www.giantbomb.com/super-soukoban/3030-46088/
 
 https://db.hfsplay.fr/games/32552-super-soukoban?lang=en
+
+https://youtu.be/hOEMdJSbXCs?si=nfCNhU6eGCdvwLS7
