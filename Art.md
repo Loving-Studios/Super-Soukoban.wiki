@@ -23,15 +23,23 @@ _First logo design_
 
 _Official Product Presentation_
 
-<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Artwork/FrontQuality.png" width="400" height="800">
-<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Artwork/Background.jpg" width="400" height="800">
+<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Artwork/FrontQuality.png" width="400" height="700">
+<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Artwork/Background.jpg" width="400" height="700">
 
 _Product Box_
 
 <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Artwork/Cartucho.jpg" width="300" height="300">
 <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Artwork/CartuchoFront.jpg" width="300" height="300">
 
-_Product Box_
+_Game_
+
+<img src="https://github.com/Loving-Studios/Super-Soukoban/blob/main/Docs/Artwork/LogoSoukoban.png" width="300" height="300">
+
+_Final Logo_
+
+<img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Artwork/Doc.jpg" width="600" height="700">
+
+_Game Document_
 
 # Sprites
 
