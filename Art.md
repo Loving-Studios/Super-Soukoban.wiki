@@ -74,7 +74,7 @@ _Main character, sprite of walking animations_
 
 _Main character, sprite animations when pushing the box_
 
-# Sprites Character
+# Sprite sheet
 
 <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/SpriteSheet.png" width="3500" height="1250">
 
