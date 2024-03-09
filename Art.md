@@ -60,7 +60,7 @@ _Game Document French version_
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Up.png" width="900" height="200"> | Up |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Down.png" width="900" height="200"> | Down |
 
-_Explicar porque el personaje tiene animaciones de retrasado_
+_Main character, sprite of walking animations_
 
 # Animations Character
 
@@ -70,7 +70,7 @@ _Explicar porque el personaje tiene animaciones de retrasado_
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/RedThing.png" width="900" height="200"> | Up |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/RedThing.png" width="900" height="200"> | Down |
 
-_Explicar porque el personaje la caja es caja_
+_Main character, sprite animations when pushing the box_
 
 # Sprites Character
 
