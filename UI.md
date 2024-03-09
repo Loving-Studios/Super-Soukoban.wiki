@@ -37,7 +37,7 @@ The setup within the two-player menu is straightforward. Each participant select
 
 At any point, either player can opt to return to the title screen by simply pressing the B button.
 
-### In Game Menu
+### Pause Menu
 
 <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Menu%2BEndingLevel/Pause%20Menu.png" width="600" height="300">
 
