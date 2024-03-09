@@ -24,7 +24,7 @@ The simplicity of the plot in Super Soukoban allows the game to focus entirely o
 
 # Gameplay
 
-## 1 PlAYER GAME
+### 1 PLAYER GAME
 
 You will be controlling a warehouse porter as he moves large crates around
 in various, labyrinthine stock rooms. The object of the game is to push
@@ -66,7 +66,7 @@ R button. It is possible to rewind all the way back to the beginning of
 the puzzle, but it would be more convenient to simply press A twice for
 the same effect.
 
-## 2 PLAYER GAME
+### 2 PLAYER GAME
 
 Both players start by choosing their sprite. You are each given an
 identical puzzle to solve. The winner is the person who does so first.
@@ -91,12 +91,12 @@ more open in their design, and can be solves more than one way.
 
 | key | Desciprion |
 | ------------- |-------------:|
-| D-pad | Moves you character, navigates menus |
-| A | Confirm menu selection, access menu during game |
-| B | Acts as "back" button on menus, resets puzzle in 2 player mode |
-| Y | Hides the step counter/limit display |
-| X | Changes the light level, navigate puzzle editor |
-| L | Undo recent moves, navigates puzzle selection menu |
-| R | Redo undone moves, navigates puzzle selection menu |
-| Select | Navigates menus |
-| Start | Confirms menu selections |
+| `D-pad`| Moves you character, navigates menus |
+| `A` | Confirm menu selection, access menu during game |
+| `B` | Acts as "back" button on menus, resets puzzle in 2 player mode |
+| `Y` | Hides the step counter/limit display |
+| `X` | Changes the light level, navigate puzzle editor |
+| `L` | Undo recent moves, navigates puzzle selection menu |
+| `R` | Redo undone moves, navigates puzzle selection menu |
+| `Select` | Navigates menus |
+| `Start` | Confirms menu selections |
