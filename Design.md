@@ -45,9 +45,9 @@ The original controls for Super Soukoban on the SNES:
 
 In the game, players assume the role of a warehouse porter tasked with manoeuvring large crates within intricate stock rooms. The primary objective entails pushing these crates onto designated target spaces, visually denoted by small red circles. Control over the porter is facilitated through the D-pad, whereby pushing boxes is achieved by direct contact in the desired direction. Notably, any box is freely positionable atop any target space.
 
-Strategic navigation is imperative, as boxes can only be propelled from the side opposite to the desired direction of travel. Prudent maneuvering is necessary to prevent boxes from becoming immobilized, a predicament commonly referred to as "deadlock," which renders the puzzle unsolvable.
+Strategic navigation is imperative, as boxes can only be propelled from the side opposite to the desired direction of travel. Prudent manoeuvring is necessary to prevent boxes from becoming immobilized, a predicament commonly referred to as "deadlock," which renders the puzzle unsolvable.
 
-Upon successfully positioning all boxes atop the red circles, the puzzle is deemed solved. A menu prompt emerges, offering options to proceed to the subsequent puzzle or to retry the current one. The former choice is executed by pressing A, while the latter necessitates selecting the second option followed by the A button, or pressing B to advance to the subsequent puzzle.
+Upon successfully positioning all boxes atop the red circles, the puzzle is deemed solved. A menu prompt emerges, offering options to proceed to the subsequent puzzle or to retry the current one. The former choice is executed by pressing A, while the latter necessitates selecting the second option followed by the A button or pressing B to advance to the subsequent puzzle.
 
 Moreover, a step limit is enforced, denoting each movement of the player across a single space as a step. Surpassing this limit mandates a restart.
 
