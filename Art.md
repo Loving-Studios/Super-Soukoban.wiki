@@ -56,8 +56,8 @@ _Game Document French version_
 
 | Image | Desciption |
 |:-------------:|:-------------:|
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/sideways.png" width="1500" height="100"> | Walk Right |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/WalkLeft.png" width="1500" height="100"> | Walk Left |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/sideways.png" width="900" height="100"> | Walk Right |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/WalkLeft.png" width="900" height="100"> | Walk Left |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Up.png" width="900" height="200"> | Up |
 | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/Down.png" width="900" height="200"> | Down |
 
