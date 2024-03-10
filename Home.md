@@ -52,3 +52,5 @@ https://youtu.be/hOEMdJSbXCs?si=nfCNhU6eGCdvwLS7
 https://www.zophar.net/music/nintendo-snes-spc/super-soukoban
 
 https://oldgameshelf.com/es/games/snes/super-soukoban-2796
+
+https://www.retrogames.cc/snes-games/super-soukoban-japan.html
