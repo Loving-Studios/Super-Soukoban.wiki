@@ -1,6 +1,6 @@
 # Music
 
-In the following [link](https://github.com/Loving-Studios/Super-Soukoban/tree/main/Docs/Music) you can find the folder with all the music tracks. The game has only music, no sound effects or voices.
+In the following [link](https://github.com/Loving-Studios/Super-Soukoban/tree/main/Docs/Music) you can find the folder with all the music tracks.
 
 | Track | Title | When it sounds | Image of when it starts | 
 | :-------------: |:-------------:| :-------------:|:-------------:|
@@ -13,3 +13,16 @@ In the following [link](https://github.com/Loving-Studios/Super-Soukoban/tree/ma
 | `7` | [07 Stage Complete](https://github.com/Loving-Studios/Super-Soukoban/raw/main/Docs/Music/07%20Stage%20Complete.ogg) | When a level is completed| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Menu%2BEndingLevel/Winning.png" width="300" height="300"> |
 | `8` | [08 Failure](https://github.com/Loving-Studios/Super-Soukoban/raw/main/Docs/Music/08%20Failure.ogg) | When the player failed level| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/Menu%2BEndingLevel/Losing.png" width="300" height="300"> |
 | `9` | [09 Staff Roll](https://github.com/Loving-Studios/Super-Soukoban/raw/main/Docs/Music/09%20Staff%20Roll.ogg) | Unknown | Unknown |
+
+
+# SFX
+
+In the following [link](https://github.com/Loving-Studios/Super-Soukoban/tree/main/Docs/SFX) you can find the folder with all the FX sounds.
+
+| Title | When it sounds | Image of when it starts | 
+|:-------------:| :-------------:|:-------------:|
+| [Move Menu](https://github.com/Loving-Studios/Super-Soukoban/raw/main/Docs/SFX/Move%20Menu.wav) | Sound effect for moving through the menu | <img src="" width="300" height="300"> |
+| [Change Screen](https://github.com/Loving-Studios/Super-Soukoban/raw/main/Docs/SFX/Change%20Screen.wav) | Sound effect that plays when changing scenes, returning to the menu, entering a level, etc. | <img src="" width="300" height="300"> |
+| [Open Pause Menu](https://github.com/Loving-Studios/Super-Soukoban/raw/main/Docs/SFX/Open%20Pause%20Menu.wav) | Sound effect that plays when opening the pause menu | <img src="" width="300" height="300"> |
+
+
