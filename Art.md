@@ -67,10 +67,10 @@ _Main character, sprite of walking animations_
 
 | Image | Desciption |
 |:-------------:|:-------------:|
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/RedThing.png" width="1500" height="100"> | Push Right |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/RedThing.png" width="1500" height="100"> | Push Left |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/RedThing.png" width="900" height="200"> | Push Up |
-| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/RedThing.png" width="900" height="200"> | Push Down |
+| <img src="https://github.com/Loving-Studios/Super-Soukoban/blob/main/Docs/Sprites/PushR.png" width="1500" height="100"> | Push Right |
+| <img src="https://github.com/Loving-Studios/Super-Soukoban/blob/main/Docs/Sprites/PushL.png" width="1500" height="100"> | Push Left |
+| <img src="Docs/Sprites/PushUp.png" width="900" height="200"> | Push Up |
+| <img src="https://github.com/Loving-Studios/Super-Soukoban/blob/main/Docs/Sprites/PushDown.png" width="900" height="200"> | Push Down |
 
 _Main character, sprite animations when pushing the box_
 
