@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Logo.png" width="500" height="500">
 
-_Loving Studios logo_
+_Loving Studios Team logo_
 
 ## Game Title
 <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Artwork/WheelLogo.png" width="800" height="400">
@@ -17,7 +17,7 @@ Developed by Thinking Rabbit, this game follows the blueprint set by the origina
 
 While Super Soukoban remains a hidden gem, it unfortunately never ventured beyond the borders of Japan.
 
-## Members
+## Members Loving Studios
 
 Pablo Sanjosé [XXPabloS](https://github.com/XXPabloS)
 
