@@ -67,10 +67,10 @@ _Main character, sprite of walking animations_
 
 | Image | Desciption |
 |:-------------:|:-------------:|
-| <img src="https://github.com/Loving-Studios/Super-Soukoban/blob/main/Docs/Sprites/PushR.png" width="300" height="50"> | Push Right |
-| <img src="https://github.com/Loving-Studios/Super-Soukoban/blob/main/Docs/Sprites/PushL.png" width="300" height="50"> | Push Left |
-| <img src="https://github.com/Loving-Studios/Super-Soukoban/blob/main/Docs/Sprites/PushUp.png" width="300" height="50"> | Push Up |
-| <img src="https://github.com/Loving-Studios/Super-Soukoban/blob/main/Docs/Sprites/PushDown.png" width="300" height="50"> | Push Down |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/PushR.png" width="300" height="50"> | Push Right |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/PushL.png" width="300" height="50"> | Push Left |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/PushUp.png" width="300" height="50"> | Push Up |
+| <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Sprites/PushDown.png" width="300" height="50"> | Push Down |
 
 _Main character, sprite animations when pushing the box_
 
