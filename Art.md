@@ -3,7 +3,7 @@
 
 Super Soukoban for SNES evokes a mood characterized by strategic engagement and cerebral challenge, underscored by its minimalist yet functional visual aesthetic. Analyzing its game art mood reveals a blend of simplicity and functionality, which contributes to the immersive puzzle-solving experience.
 
-Conceptually, the game's art direction leans towards a utilitarian style, prioritizing clarity and ease of navigation over elaborate graphical flourishes. The environments are depicted in a straightforward manner, with basic geometric shapes representing the various elements such as walls, crates, and target spaces. This simplistic approach enhances the focus on puzzle-solving mechanics, allowing players to decipher the challenges without unnecessary distractions.
+Conceptually, the game's art direction leans towards a utilitarian style, prioritizing clarity and ease of navigation over elaborate graphical flourishes. The environments are depicted straightforwardly, with basic geometric shapes representing the various elements such as walls, crates, and target spaces. This simplistic approach enhances the focus on puzzle-solving mechanics, allowing players to decipher the challenges without unnecessary distractions.
 
 Despite its straightforward visuals, Super Soukoban manages to convey a mood of intellectual stimulation and problem-solving satisfaction. The game's puzzles are meticulously crafted to provide a gradual increase in difficulty, leading players through increasingly complex scenarios that test their spatial reasoning and strategic planning skills.
 
