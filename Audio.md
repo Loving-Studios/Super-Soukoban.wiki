@@ -21,8 +21,8 @@ In the following [link](https://github.com/Loving-Studios/Super-Soukoban/tree/ma
 
 | Title | When it sounds | Image of when it starts | 
 |:-------------:| :-------------:|:-------------:|
-| [Move Menu](https://github.com/Loving-Studios/Super-Soukoban/raw/main/Docs/SFX/Move%20Menu.wav) | Sound effect for moving through the menu | <img src="" width="300" height="300"> |
-| [Change Screen](https://github.com/Loving-Studios/Super-Soukoban/raw/main/Docs/SFX/Change%20Screen.wav) | Sound effect that plays when changing scenes, returning to the menu, entering a level, etc. | <img src="" width="300" height="300"> |
-| [Open Pause Menu](https://github.com/Loving-Studios/Super-Soukoban/raw/main/Docs/SFX/Open%20Pause%20Menu.wav) | Sound effect that plays when opening the pause menu | <img src="" width="300" height="300"> |
+| [Move Menu](https://github.com/Loving-Studios/Super-Soukoban/raw/main/Docs/SFX/Move%20Menu.wav) | Sound effect for moving through the menu | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/GIF/Move%20Menu%20Gif.gif" width="300" height="300"> |
+| [Change Screen](https://github.com/Loving-Studios/Super-Soukoban/raw/main/Docs/SFX/Change%20Screen.wav) | Sound effect that plays when changing scenes, returning to the menu, entering a level, etc. | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/GIF/Change%20Screen%20Gif.gif" width="300" height="300"> |
+| [Open Pause Menu](https://github.com/Loving-Studios/Super-Soukoban/raw/main/Docs/SFX/Open%20Pause%20Menu.wav) | Sound effect that plays when opening the pause menu | <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Screenshots/GIF/Open%20Pause%20Menu%20Gif.gif" width="300" height="300"> |
 
 
