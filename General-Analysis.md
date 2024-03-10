@@ -23,21 +23,21 @@ Here’s the breakdown of the genre:
 
 ### Similar Games
 
-* Sokoban Classic is the predecessor to Super Soukoban, originated in Japan in the early 1980s. It laid the foundation for the entire Sokoban puzzle subgenre. In Sokoban, you maneuver a warehouse worker who pushes crates to designated storage locations. The catch? Crates can only be pushed (not pulled), and you must plan your moves carefully to avoid getting stuck.
+* Sokoban Classic is the predecessor to Super Soukoban, which originated in Japan in the early 1980s. It laid the foundation for the entire Sokoban puzzle subgenre. In Sokoban, you manoeuvre a warehouse worker who pushes crates to designated storage locations. The catch? Crates can only be pushed (not pulled), and you must plan your moves carefully to avoid getting stuck.
 
 <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Similar%20Games/Sokoban1.jpg" width="300" height="300">
 <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Similar%20Games/Sokoban2.jpg" width="300" height="300">
 
 Sokoban Classic [Gameplay](https://www.youtube.com/watch?v=Rjw_q9WH1Ao)
 
-* Boxxle it's a game dveloped by Thinking Rabbit and published by Fujisankei Communications International, Boxxle appeared on the Game Boy and Game Gear handheld consoles. Boxxle offers an impressive 108 levels and introduces two new functions: the ability to undo one move and replay a level up to a certain point. In this game, you play as a protagonist working in a warehouse to earn money for gifts for your girlfriend. Boxxle’s popularity soared due to its release on handheld devices, making it a notable entry in the Sokoban genre.
+* Boxxle it's a game developed by Thinking Rabbit and published by Fujisankei Communications International, Boxxle appeared on the Game Boy and Game Gear handheld consoles. Boxxle offers an impressive 108 levels and introduces two new functions: the ability to undo one move and replay a level up to a certain point. In this game, you play as a protagonist working in a warehouse to earn money for gifts for your girlfriend. Boxxle’s popularity soared due to its release on handheld devices, making it a notable entry in the Sokoban genre.
 
 <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Similar%20Games/Boxxle1.jpg" width="300" height="300">
 <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Similar%20Games/Boxxle2.webp" width="300" height="300">
 
 Boxxle [Gameplay](https://www.youtube.com/watch?v=TBQNFajFk0E)
 
-* SOK is a classic sokoban puzzle game developed by Siberian Mouse. It was released on December 22, 2017, it's available on Steam. In SOK, your task is to strategically move boxes to their designated positions. The catch? You can only push the boxes (no pulling allowed!). The key for completing each level is to plan your moves carefully and avoide getting stuck.
+* SOK is a classic Sokoban puzzle game developed by Siberian Mouse. It was released on December 22, 2017, it's available on Steam. In SOK, your task is to strategically move boxes to their designated positions. The catch? You can only push the boxes (no pulling allowed!). The key for completing each level is to plan your moves carefully and avoid getting stuck.
 
 <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Similar%20Games/SOK1.jpg" width="300" height="300"> <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Similar%20Games/SOK2.jpg" width="300" height="300">
 
@@ -96,7 +96,7 @@ These chips allowed for advanced graphics, sound, and gameplay features.
 **Display**:
 * Resolution: Up to 512 x 448 pixels
 
-* Colors: 32,768 colors available, with 256 colors on screen
+* Colors: 32,768 colours available, with 256 colours on screen
 
 * Maximum Sprite Size: 64 x 64 pixels
 
@@ -119,9 +119,9 @@ Super Soukoban, an illustrious chapter in the annals of gaming history, traces i
 <img src="https://raw.githubusercontent.com/Loving-Studios/Super-Soukoban/main/Docs/Artwork/CartuchoFront.jpg" width="200" height="200">
 
 
-Set against a grid of squares, with some squares housing boxes and others serving as storage locations, gameplay hinges on strategic movement. Players maneuver horizontally or vertically across vacant floor squares, encountering impassable barriers in the form of walls or boxes. Each push demands meticulous forethought, as a single misstep could result in insurmountable obstacles, such as boxed-in corners or blockades.
+Set against a grid of squares, with some squares housing boxes and others serving as storage locations, gameplay hinges on strategic movement. Players manoeuvre horizontally or vertically across vacant floor squares, encountering impassable barriers in the form of walls or boxes. Each push demands meticulous forethought, as a single misstep could result in insurmountable obstacles, such as boxed-in corners or blockades.
 
-Solving the puzzle necessitates a blend of planning and spatial awareness, ensuring each box finds its rightful place on the storage squares. Sokoban swiftly garnered acclaim in Japan, boasting sales exceeding 400,000 copies prior to its introduction in the United States. Spectrum HoloByte facilitated its American debut in 1988 under the title Soko-Ban, releasing versions for platforms like the IBM PC, Commodore 64, and Apple II.
+Solving the puzzle necessitates a blend of planning and spatial awareness, ensuring each box finds its rightful place on the storage squares. Sokoban swiftly garnered acclaim in Japan, boasting sales exceeding 400,000 copies before its introduction in the United States. Spectrum HoloByte facilitated its American debut in 1988 under the title Soko-Ban, releasing versions for platforms like the IBM PC, Commodore 64, and Apple II.
 
 Sokoban's allure transcended geographical boundaries, with adaptations proliferating across diverse computing platforms and devices. Amidst this fervor, Super Soukoban emerged as a distinctive rendition, crafted by Imabayashi himself in 1980. Renowned for its seamless blend of simplicity and complexity, Soukoban swiftly captivated audiences across Asia, solidifying its status as a cultural phenomenon.
 
